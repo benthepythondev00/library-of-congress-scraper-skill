@@ -1,0 +1,59 @@
+{
+  "actor": "benthepythondev/library-of-congress-scraper",
+  "actor_id": "yqNFU81VQyCahkZG8",
+  "name": "library-of-congress-scraper",
+  "title": "Library of Congress Scraper - Collection Search",
+  "description": "Search Library of Congress collections and export titles, dates, contributors, descriptions, subjects, formats, images and links.",
+  "categories": [
+    "OTHER",
+    "DEVELOPER_TOOLS",
+    "AUTOMATION"
+  ],
+  "store_url": "https://apify.com/benthepythondev/library-of-congress-scraper",
+  "markdown_url": "https://apify.com/benthepythondev/library-of-congress-scraper.md",
+  "mcp_url": "https://mcp.apify.com/?tools=benthepythondev/library-of-congress-scraper",
+  "pricing_model": "PAY_PER_EVENT",
+  "pricing_effective_since": "2026-08-02T23:07:09.000Z",
+  "pricing_events": [
+    {
+      "event": "apify-actor-start",
+      "price_usd": 5e-05,
+      "tier_prices_usd": {
+        "FREE": 5e-05,
+        "BRONZE": 4.5e-05,
+        "SILVER": 4.25e-05,
+        "GOLD": 4e-05
+      },
+      "title": "Actor Start"
+    },
+    {
+      "event": "apify-default-dataset-item",
+      "price_usd": 0.0015,
+      "tier_prices_usd": {
+        "FREE": 0.0015,
+        "BRONZE": 0.00135,
+        "SILVER": 0.001275,
+        "GOLD": 0.0012
+      },
+      "title": "result"
+    }
+  ],
+  "default_run_options": {
+    "memory_mbytes": 512,
+    "timeout_secs": 300
+  },
+  "latest_build": {
+    "build_id": "LQ09wdSRNPOgWgk4W",
+    "build_number": "1.0.11",
+    "finished_at": "2026-12-11T23:10:18.843Z",
+    "min_memory_mbytes": 512,
+    "max_memory_mbytes": 1024,
+    "max_run_duration_secs": null
+  },
+  "stats": {
+    "total_runs": 181,
+    "total_users": 1,
+    "total_users_30_days": 0
+  },
+  "generated_from": "https://api.apify.com/v2/acts/benthepythondev~library-of-congress-scraper"
+}

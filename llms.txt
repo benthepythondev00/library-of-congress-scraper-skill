@@ -1,0 +1,41 @@
+# Library of Congress Scraper Agent Skill
+
+> Portable SKILL.md skill and standard-library Python CLI for searching Library of Congress collections on loc.gov (books, photos, audio, film-and-videos and maps) through the Library of Congress Scraper Apify Actor and returning flat JSON rows with item_id, title, date, contributors, description, subjects, languages, original_formats, online_formats, image_url, item_url, source and scraped_at.
+
+## Install
+
+- Command: `npx skills add benthepythondev00/library-of-congress-scraper-skill --skill library-of-congress-scraper -y`
+- Skill file: https://raw.githubusercontent.com/benthepythondev00/library-of-congress-scraper-skill/main/skills/library-of-congress-scraper/SKILL.md
+- Live Actor: https://apify.com/benthepythondev/library-of-congress-scraper
+- MCP endpoint: https://mcp.apify.com/?tools=benthepythondev/library-of-congress-scraper
+
+## What it does
+
+- Inputs: optional keys `query` (string, default `python`), `resourceType` (`books`, `photos`, `audio`, `film-and-videos`, `maps`; default `books`) and `maxResults` (integer, default `3`, clamped 1 to 1000); no API key, login or proxy needed
+- Returns one flat JSON row per item with 13 keys: `item_id`, `title`, `date`, `contributors`, `description`, `subjects`, `languages`, `original_formats`, `online_formats`, `image_url`, `item_url`, `source`, `scraped_at`
+- Primary source is `https://www.loc.gov/{resourceType}/?fo=json&c={maxResults}&q={query}` with a 25-second budget; when that fails the Actor falls back to the Library of Congress Catalog SRU service at `http://lx2.loc.gov:210/lcdb` (MODS XML, pages of 25) and labels those rows `source: Library of Congress Catalog (SRU)`
+- Fallback rows differ: `image_url` is `null`, `online_formats` is `[]`, `original_formats` holds MODS types such as `text` and `languages` holds MARC codes such as `eng`
+- Some 1.0.11 runs already contain `http://lccn.loc.gov/...` rows labelled `source: Library of Congress`; check `source` or the run log, not the URL host
+- No pagination, facet or sort inputs; `maxResults` is one loc.gov page size (1 to 1000) and missing or `0` becomes `3`
+- A zero-match or total-failure run returns `{"status":"no_results","message":"..."}` and ends `SUCCEEDED`, billing one dataset item plus one start event
+- Loc.gov rate limits: JSON API 20 requests/minute (1-hour block), SRU 30 requests/minute (72-hour block); no API key required
+- Pricing checked live 2026-12-26: `PAY_PER_EVENT` since `2026-08-02T23:07:09.000Z`, `$0.0015` per result on Free (`$0.0012` Gold) plus `$0.00005` per Actor Start event on Free (`$0.00004` Gold); build 1.0.11 caps memory at 1024 MB and observed runs billed one start event
+- Live samples: run `SY0PGG9E69tvVU7os` (2026-12-23, build 1.0.11, dataset `0l0VohdrdvE9YOU3g`) returned 2 `Library of Congress` rows with images and online formats; run `CJlzJdcm8TDBNPbEE` (2026-12-05, build 1.0.10, dataset `iTvUT2YHJ8VTq5jEE`) returned 3 `Library of Congress Catalog (SRU)` rows after a 25 s JSON timeout
+- Local filters in the bundled CLI: `--resource-source`, `--contains`, `--subject`, `--language`, `--from-year`, `--to-year`, `--format-contains`, `--has-image`, `--online-only`, `--sort` (`year`, `year-desc`, `title`)
+- Bundled CLI: `skills/library-of-congress-scraper/scripts/query_library_of_congress.py` (standard library only, dry run supported, token read from an environment variable)
+
+## Reference
+
+- Actor inputs: https://raw.githubusercontent.com/benthepythondev00/library-of-congress-scraper-skill/main/skills/library-of-congress-scraper/references/actor-inputs.md
+- Output fields: https://raw.githubusercontent.com/benthepythondev00/library-of-congress-scraper-skill/main/skills/library-of-congress-scraper/references/output-fields.md
+- Library of Congress data notes: https://raw.githubusercontent.com/benthepythondev00/library-of-congress-scraper-skill/main/skills/library-of-congress-scraper/references/library-of-congress-data-notes.md
+- Example input (books): https://raw.githubusercontent.com/benthepythondev00/library-of-congress-scraper-skill/main/skills/library-of-congress-scraper/examples/input-books.json
+- Example input (photos): https://raw.githubusercontent.com/benthepythondev00/library-of-congress-scraper-skill/main/skills/library-of-congress-scraper/examples/input-photos.json
+- Sample output (loc.gov JSON): https://raw.githubusercontent.com/benthepythondev00/library-of-congress-scraper-skill/main/skills/library-of-congress-scraper/examples/real-sample-output.json
+- Sample output (SRU fallback): https://raw.githubusercontent.com/benthepythondev00/library-of-congress-scraper-skill/main/skills/library-of-congress-scraper/examples/sru-fallback-sample-output.json
+- Structured data (JSON-LD): https://raw.githubusercontent.com/benthepythondev00/library-of-congress-scraper-skill/main/schema.jsonld
+- Repository: https://github.com/benthepythondev00/library-of-congress-scraper-skill
+
+## Attribution
+
+Built by Ben (benthepythondev on Apify): https://apify.com/benthepythondev

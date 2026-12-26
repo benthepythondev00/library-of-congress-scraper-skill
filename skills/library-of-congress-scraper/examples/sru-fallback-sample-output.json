@@ -1,0 +1,83 @@
+[
+  {
+    "item_id": "https://lccn.loc.gov/93980576",
+    "title": "Python! python!",
+    "date": "1992",
+    "contributors": [
+      "Chimombo, Steve Bernard Miles."
+    ],
+    "description": [
+      "Steve Chimombo.",
+      "\"An epic poem\"--Cover.",
+      "xvii, 109 p. ; 20 cm."
+    ],
+    "subjects": [],
+    "languages": [
+      "eng"
+    ],
+    "original_formats": [
+      "text"
+    ],
+    "online_formats": [],
+    "image_url": null,
+    "item_url": "https://lccn.loc.gov/93980576",
+    "source": "Library of Congress Catalog (SRU)",
+    "scraped_at": "2026-12-05T07:53:17.794874+00:00"
+  },
+  {
+    "item_id": "https://lccn.loc.gov/2009936814",
+    "title": "Beginning Python : Using Python 2.6 and Python 3.1",
+    "date": "2010",
+    "contributors": [
+      "Payne, James,, 1977?-"
+    ],
+    "description": [
+      "James Payne.",
+      "Includes index.",
+      "xxxiv, 588 p. : ill. ; 24 cm."
+    ],
+    "subjects": [
+      "Python (Computer program language)"
+    ],
+    "languages": [
+      "eng"
+    ],
+    "original_formats": [
+      "text"
+    ],
+    "online_formats": [],
+    "image_url": null,
+    "item_url": "https://lccn.loc.gov/2009936814",
+    "source": "Library of Congress Catalog (SRU)",
+    "scraped_at": "2026-12-05T07:53:17.794986+00:00"
+  },
+  {
+    "item_id": "https://lccn.loc.gov/2025398329",
+    "title": "Pythons' autobiography",
+    "date": "2005",
+    "contributors": [],
+    "description": [
+      "by the Pythons.",
+      "Includes bibliographical references and index.",
+      "463 pages [64] pages of plates : illustrations (some color), portraits (some color) ; 20 cm"
+    ],
+    "subjects": [
+      "e-uk---",
+      "Monty Python (Comedy troupe)",
+      "Comedians -- Great Britain -- Biography",
+      "Comedians",
+      "Great Britain"
+    ],
+    "languages": [
+      "eng"
+    ],
+    "original_formats": [
+      "text"
+    ],
+    "online_formats": [],
+    "image_url": null,
+    "item_url": "https://lccn.loc.gov/2025398329",
+    "source": "Library of Congress Catalog (SRU)",
+    "scraped_at": "2026-12-05T07:53:17.795031+00:00"
+  }
+]

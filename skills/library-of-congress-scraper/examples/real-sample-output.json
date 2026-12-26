@@ -1,0 +1,80 @@
+[
+  {
+    "item_id": "http://www.loc.gov/item/2019770598/",
+    "title": "Programming for Computations - Python : A Gentle Introduction to Numerical Simulations with Python",
+    "date": "2016-01-01",
+    "contributors": [
+      "linge, svein",
+      "langtangen, hans petter"
+    ],
+    "description": [
+      "This book presents computer programming as a key method for solving mathematical problems. There are two versions of the book, one for MATLAB and one for Python. The book was inspired by the Springer book TCSE 6: A Primer on Scientific Programming with Python (by Langtangen), but the style is more accessible and concise, in keeping with the needs of engineering students. The book outlines the shortest possible path from no previous experience with programming to a set of skills that allows the students to write simple programs for solving common mathematical problems with numerical methods in engineering and science courses. The emphasis is on generic algorithms, clean design of programs, use of functions, and automatic tests for verification."
+    ],
+    "subjects": [
+      "numerical analysis",
+      "computer software",
+      "computer mathematics",
+      "computational science and engineering",
+      "mathematical software",
+      "numeric computing"
+    ],
+    "languages": [
+      "english"
+    ],
+    "original_formats": [
+      "book"
+    ],
+    "online_formats": [
+      "image",
+      "epub"
+    ],
+    "image_url": [
+      "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/77/05/98/2019770598/2019770598.gif",
+      "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/77/05/98/2019770598/2019770598.gif#h=1175&w=827"
+    ],
+    "item_url": "http://www.loc.gov/item/2019770598/",
+    "source": "Library of Congress",
+    "scraped_at": "2026-12-23T15:35:44.013217+00:00"
+  },
+  {
+    "item_id": "http://www.loc.gov/item/2019755653/",
+    "title": "Solving PDEs in Python : The FEniCS Tutorial I",
+    "date": "2016-01-01",
+    "contributors": [
+      "logg, anders",
+      "langtangen, hans petter"
+    ],
+    "description": [
+      "This book offers a concise and gentle introduction to finite element programming in Python based on the popular FEniCS software library. Using a series of examples, including the Poisson equation, the equations of linear elasticity, the incompressible Navier-Stokes equations, and systems of nonlinear advection-diffusion-reaction equations, it guides readers through the essential steps to quickly solving a PDE in FEniCS, such as how to define a finite variational problem, how to set boundary conditions, how to solve linear and nonlinear systems, and how to visualize solutions and structure finite element Python programs. This book is open access under a CC BY license."
+    ],
+    "subjects": [
+      "algorithms",
+      "numerical analysis",
+      "computer software",
+      "computer mathematics",
+      "software engineering/programming and operating systems",
+      "computational science and engineering",
+      "visualization",
+      "mathematical software",
+      "software engineering",
+      "mathematics"
+    ],
+    "languages": [
+      "english"
+    ],
+    "original_formats": [
+      "book"
+    ],
+    "online_formats": [
+      "image",
+      "pdf"
+    ],
+    "image_url": [
+      "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/75/56/53/2019755653/2019755653.gif",
+      "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/75/56/53/2019755653/2019755653.gif#h=1254&w=827"
+    ],
+    "item_url": "http://www.loc.gov/item/2019755653/",
+    "source": "Library of Congress",
+    "scraped_at": "2026-12-23T15:35:44.013235+00:00"
+  }
+]

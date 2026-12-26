@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "Library of Congress Scraper Agent Skill (SKILL.md)",
+  "description": "Portable SKILL.md and standard-library Python CLI for searching Library of Congress collections on loc.gov (books, photos, audio, film-and-videos and maps) through the Library of Congress Scraper Apify Actor and returning flat JSON rows with item_id, title, date, contributors, description, subjects, languages, original_formats, online_formats, image_url, item_url, source and scraped_at.",
+  "codeRepository": "https://github.com/benthepythondev00/library-of-congress-scraper-skill",
+  "programmingLanguage": "Python",
+  "license": "https://opensource.org/licenses/MIT",
+  "datePublished": "2026-12-26",
+  "dateModified": "2026-12-26",
+  "keywords": [
+    "Library of Congress",
+    "loc.gov",
+    "Library of Congress scraper",
+    "collection search",
+    "historical photographs",
+    "public domain images",
+    "catalog metadata",
+    "Apify Actor",
+    "Agent Skills"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Ben",
+    "alternateName": "benthepythondev",
+    "url": "https://apify.com/benthepythondev"
+  },
+  "isBasedOn": {
+    "@type": "SoftwareApplication",
+    "name": "Library of Congress Scraper - Collection Search",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Cloud",
+    "url": "https://apify.com/benthepythondev/library-of-congress-scraper"
+  }
+}
