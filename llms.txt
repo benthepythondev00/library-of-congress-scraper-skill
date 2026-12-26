@@ -19,6 +19,7 @@
 - No pagination, facet or sort inputs; `maxResults` is one loc.gov page size (1 to 1000) and missing or `0` becomes `3`
 - A zero-match or total-failure run returns `{"status":"no_results","message":"..."}` and ends `SUCCEEDED`, billing one dataset item plus one start event
 - Loc.gov rate limits: JSON API 20 requests/minute (1-hour block), SRU 30 requests/minute (72-hour block); no API key required
+- The bundled CLI passes `maxTotalChargeUsd` as a hard stop, capped at `maxResults * $0.0015 + $0.00005 + $0.0001` on the Free plan
 - Pricing checked live 2026-12-26: `PAY_PER_EVENT` since `2026-08-02T23:07:09.000Z`, `$0.0015` per result on Free (`$0.0012` Gold) plus `$0.00005` per Actor Start event on Free (`$0.00004` Gold); build 1.0.11 caps memory at 1024 MB and observed runs billed one start event
 - Live samples: run `SY0PGG9E69tvVU7os` (2026-12-23, build 1.0.11, dataset `0l0VohdrdvE9YOU3g`) returned 2 `Library of Congress` rows with images and online formats; run `CJlzJdcm8TDBNPbEE` (2026-12-05, build 1.0.10, dataset `iTvUT2YHJ8VTq5jEE`) returned 3 `Library of Congress Catalog (SRU)` rows after a 25 s JSON timeout
 - Local filters in the bundled CLI: `--resource-source`, `--contains`, `--subject`, `--language`, `--from-year`, `--to-year`, `--format-contains`, `--has-image`, `--online-only`, `--sort` (`year`, `year-desc`, `title`)
